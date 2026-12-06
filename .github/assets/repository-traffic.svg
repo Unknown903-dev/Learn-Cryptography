@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title description">
   <title id="title">Learn Cryptography repository views and clones</title>
-  <desc id="description">Daily GitHub traffic from Nov 9, 2026 through Dec 4, 2026. 138 total views and 510 total clones.</desc>
+  <desc id="description">Daily GitHub traffic from Nov 9, 2026 through Dec 5, 2026. 138 total views and 531 total clones.</desc>
   <rect width="1000" height="430" rx="18" fill="#080b14"/>
   <rect x="1" y="1" width="998" height="428" rx="17" fill="none" stroke="#334155"/>
   <text x="40" y="48" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="25" font-weight="800">Repository traffic</text>
-  <text x="40" y="76" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Nov 9, 2026 — Dec 4, 2026 · UTC</text>
+  <text x="40" y="76" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Nov 9, 2026 — Dec 5, 2026 · UTC</text>
   <circle cx="530" cy="46" r="6" fill="#38bdf8"/>
   <text x="544" y="51" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14">Views: 138</text>
   <circle cx="700" cy="46" r="6" fill="#a855f7"/>
-  <text x="714" y="51" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14">Clones: 510</text>
+  <text x="714" y="51" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14">Clones: 531</text>
   <line x1="72" x2="968" y1="368" y2="368" stroke="#334155" stroke-opacity="0.55"/>
   <text x="58" y="373" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="end">0</text>
   <line x1="72" x2="968" y1="307" y2="307" stroke="#334155" stroke-opacity="0.55"/>
@@ -20,63 +20,66 @@
   <line x1="72" x2="968" y1="124" y2="124" stroke="#334155" stroke-opacity="0.55"/>
   <text x="58" y="129" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="end">176</text>
   <text x="72" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 9</text>
-  <text x="251.20000000000002" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 14</text>
-  <text x="430.40000000000003" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 19</text>
-  <text x="609.6" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 24</text>
-  <text x="788.8000000000001" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 29</text>
-  <text x="968" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Dec 4</text>
-  <polyline points="72.0,368.0 107.8,368.0 143.7,368.0 179.5,223.8 215.4,330.6 251.2,368.0 287.0,368.0 322.9,359.7 358.7,368.0 394.6,368.0 430.4,368.0 466.2,368.0 502.1,368.0 537.9,368.0 573.8,368.0 609.6,368.0 645.4,366.6 681.3,368.0 717.1,368.0 753.0,368.0 788.8,368.0 824.6,368.0 860.5,368.0 896.3,368.0 932.2,368.0 968.0,368.0" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="72.0,365.2 107.8,368.0 143.7,365.2 179.5,125.4 215.4,290.4 251.2,282.0 287.0,363.8 322.9,363.8 358.7,365.2 394.6,347.2 430.4,365.2 466.2,365.2 502.1,307.0 537.9,338.9 573.8,359.7 609.6,358.3 645.4,298.7 681.3,361.1 717.1,361.1 753.0,363.8 788.8,345.8 824.6,363.8 860.5,362.5 896.3,348.6 932.2,363.8 968.0,361.1" fill="none" stroke="#a855f7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="244.30769230769232" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 14</text>
+  <text x="416.61538461538464" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 19</text>
+  <text x="588.9230769230769" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 24</text>
+  <text x="761.2307692307693" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Nov 29</text>
+  <text x="933.5384615384615" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Dec 4</text>
+  <text x="968" y="406" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle">Dec 5</text>
+  <polyline points="72.0,368.0 106.5,368.0 140.9,368.0 175.4,223.8 209.8,330.6 244.3,368.0 278.8,368.0 313.2,359.7 347.7,368.0 382.2,368.0 416.6,368.0 451.1,368.0 485.5,368.0 520.0,368.0 554.5,368.0 588.9,368.0 623.4,366.6 657.8,368.0 692.3,368.0 726.8,368.0 761.2,368.0 795.7,368.0 830.2,368.0 864.6,368.0 899.1,368.0 933.5,368.0 968.0,368.0" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="72.0,365.2 106.5,368.0 140.9,365.2 175.4,125.4 209.8,290.4 244.3,282.0 278.8,363.8 313.2,363.8 347.7,365.2 382.2,347.2 416.6,365.2 451.1,365.2 485.5,307.0 520.0,338.9 554.5,359.7 588.9,358.3 623.4,298.7 657.8,361.1 692.3,361.1 726.8,363.8 761.2,345.8 795.7,363.8 830.2,362.5 864.6,348.6 899.1,363.8 933.5,361.1 968.0,338.9" fill="none" stroke="#a855f7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="72" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 9, 2026: 0 views</title></circle>
   <circle cx="72" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 9, 2026: 2 clones</title></circle>
-  <circle cx="107.84" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 10, 2026: 0 views</title></circle>
-  <circle cx="107.84" cy="368" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 10, 2026: 0 clones</title></circle>
-  <circle cx="143.68" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 11, 2026: 0 views</title></circle>
-  <circle cx="143.68" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 11, 2026: 2 clones</title></circle>
-  <circle cx="179.51999999999998" cy="223.8181818181818" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 12, 2026: 104 views</title></circle>
-  <circle cx="179.51999999999998" cy="125.38636363636365" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 12, 2026: 175 clones</title></circle>
-  <circle cx="215.36" cy="330.5681818181818" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 13, 2026: 27 views</title></circle>
-  <circle cx="215.36" cy="290.3636363636364" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 13, 2026: 56 clones</title></circle>
-  <circle cx="251.20000000000002" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 14, 2026: 0 views</title></circle>
-  <circle cx="251.20000000000002" cy="282.04545454545456" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 14, 2026: 62 clones</title></circle>
-  <circle cx="287.03999999999996" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 15, 2026: 0 views</title></circle>
-  <circle cx="287.03999999999996" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 15, 2026: 3 clones</title></circle>
-  <circle cx="322.88" cy="359.6818181818182" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 16, 2026: 6 views</title></circle>
-  <circle cx="322.88" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 16, 2026: 3 clones</title></circle>
-  <circle cx="358.72" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 17, 2026: 0 views</title></circle>
-  <circle cx="358.72" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 17, 2026: 2 clones</title></circle>
-  <circle cx="394.56" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 18, 2026: 0 views</title></circle>
-  <circle cx="394.56" cy="347.20454545454544" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 18, 2026: 15 clones</title></circle>
-  <circle cx="430.40000000000003" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 19, 2026: 0 views</title></circle>
-  <circle cx="430.40000000000003" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 19, 2026: 2 clones</title></circle>
-  <circle cx="466.24" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 20, 2026: 0 views</title></circle>
-  <circle cx="466.24" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 20, 2026: 2 clones</title></circle>
-  <circle cx="502.08" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 21, 2026: 0 views</title></circle>
-  <circle cx="502.08" cy="307" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 21, 2026: 44 clones</title></circle>
-  <circle cx="537.9200000000001" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 22, 2026: 0 views</title></circle>
-  <circle cx="537.9200000000001" cy="338.8863636363636" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 22, 2026: 21 clones</title></circle>
-  <circle cx="573.76" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 23, 2026: 0 views</title></circle>
-  <circle cx="573.76" cy="359.6818181818182" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 23, 2026: 6 clones</title></circle>
-  <circle cx="609.6" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 24, 2026: 0 views</title></circle>
-  <circle cx="609.6" cy="358.29545454545456" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 24, 2026: 7 clones</title></circle>
-  <circle cx="645.44" cy="366.6136363636364" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 25, 2026: 1 views</title></circle>
-  <circle cx="645.44" cy="298.6818181818182" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 25, 2026: 50 clones</title></circle>
-  <circle cx="681.2800000000001" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 26, 2026: 0 views</title></circle>
-  <circle cx="681.2800000000001" cy="361.0681818181818" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 26, 2026: 5 clones</title></circle>
-  <circle cx="717.12" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 27, 2026: 0 views</title></circle>
-  <circle cx="717.12" cy="361.0681818181818" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 27, 2026: 5 clones</title></circle>
-  <circle cx="752.96" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 28, 2026: 0 views</title></circle>
-  <circle cx="752.96" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 28, 2026: 3 clones</title></circle>
-  <circle cx="788.8000000000001" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 29, 2026: 0 views</title></circle>
-  <circle cx="788.8000000000001" cy="345.8181818181818" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 29, 2026: 16 clones</title></circle>
-  <circle cx="824.64" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 30, 2026: 0 views</title></circle>
-  <circle cx="824.64" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 30, 2026: 3 clones</title></circle>
-  <circle cx="860.48" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 1, 2026: 0 views</title></circle>
-  <circle cx="860.48" cy="362.45454545454544" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 1, 2026: 4 clones</title></circle>
-  <circle cx="896.32" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 2, 2026: 0 views</title></circle>
-  <circle cx="896.32" cy="348.59090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 2, 2026: 14 clones</title></circle>
-  <circle cx="932.16" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 3, 2026: 0 views</title></circle>
-  <circle cx="932.16" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 3, 2026: 3 clones</title></circle>
-  <circle cx="968" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 4, 2026: 0 views</title></circle>
-  <circle cx="968" cy="361.0681818181818" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 4, 2026: 5 clones</title></circle>
+  <circle cx="106.46153846153847" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 10, 2026: 0 views</title></circle>
+  <circle cx="106.46153846153847" cy="368" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 10, 2026: 0 clones</title></circle>
+  <circle cx="140.92307692307693" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 11, 2026: 0 views</title></circle>
+  <circle cx="140.92307692307693" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 11, 2026: 2 clones</title></circle>
+  <circle cx="175.3846153846154" cy="223.8181818181818" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 12, 2026: 104 views</title></circle>
+  <circle cx="175.3846153846154" cy="125.38636363636365" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 12, 2026: 175 clones</title></circle>
+  <circle cx="209.84615384615387" cy="330.5681818181818" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 13, 2026: 27 views</title></circle>
+  <circle cx="209.84615384615387" cy="290.3636363636364" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 13, 2026: 56 clones</title></circle>
+  <circle cx="244.30769230769232" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 14, 2026: 0 views</title></circle>
+  <circle cx="244.30769230769232" cy="282.04545454545456" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 14, 2026: 62 clones</title></circle>
+  <circle cx="278.7692307692308" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 15, 2026: 0 views</title></circle>
+  <circle cx="278.7692307692308" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 15, 2026: 3 clones</title></circle>
+  <circle cx="313.2307692307692" cy="359.6818181818182" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 16, 2026: 6 views</title></circle>
+  <circle cx="313.2307692307692" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 16, 2026: 3 clones</title></circle>
+  <circle cx="347.69230769230774" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 17, 2026: 0 views</title></circle>
+  <circle cx="347.69230769230774" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 17, 2026: 2 clones</title></circle>
+  <circle cx="382.15384615384613" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 18, 2026: 0 views</title></circle>
+  <circle cx="382.15384615384613" cy="347.20454545454544" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 18, 2026: 15 clones</title></circle>
+  <circle cx="416.61538461538464" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 19, 2026: 0 views</title></circle>
+  <circle cx="416.61538461538464" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 19, 2026: 2 clones</title></circle>
+  <circle cx="451.0769230769231" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 20, 2026: 0 views</title></circle>
+  <circle cx="451.0769230769231" cy="365.22727272727275" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 20, 2026: 2 clones</title></circle>
+  <circle cx="485.53846153846155" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 21, 2026: 0 views</title></circle>
+  <circle cx="485.53846153846155" cy="307" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 21, 2026: 44 clones</title></circle>
+  <circle cx="520" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 22, 2026: 0 views</title></circle>
+  <circle cx="520" cy="338.8863636363636" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 22, 2026: 21 clones</title></circle>
+  <circle cx="554.4615384615385" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 23, 2026: 0 views</title></circle>
+  <circle cx="554.4615384615385" cy="359.6818181818182" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 23, 2026: 6 clones</title></circle>
+  <circle cx="588.9230769230769" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 24, 2026: 0 views</title></circle>
+  <circle cx="588.9230769230769" cy="358.29545454545456" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 24, 2026: 7 clones</title></circle>
+  <circle cx="623.3846153846155" cy="366.6136363636364" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 25, 2026: 1 views</title></circle>
+  <circle cx="623.3846153846155" cy="298.6818181818182" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 25, 2026: 50 clones</title></circle>
+  <circle cx="657.8461538461538" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 26, 2026: 0 views</title></circle>
+  <circle cx="657.8461538461538" cy="361.0681818181818" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 26, 2026: 5 clones</title></circle>
+  <circle cx="692.3076923076923" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 27, 2026: 0 views</title></circle>
+  <circle cx="692.3076923076923" cy="361.0681818181818" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 27, 2026: 5 clones</title></circle>
+  <circle cx="726.7692307692307" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 28, 2026: 0 views</title></circle>
+  <circle cx="726.7692307692307" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 28, 2026: 3 clones</title></circle>
+  <circle cx="761.2307692307693" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 29, 2026: 0 views</title></circle>
+  <circle cx="761.2307692307693" cy="345.8181818181818" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 29, 2026: 16 clones</title></circle>
+  <circle cx="795.6923076923077" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Nov 30, 2026: 0 views</title></circle>
+  <circle cx="795.6923076923077" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Nov 30, 2026: 3 clones</title></circle>
+  <circle cx="830.1538461538462" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 1, 2026: 0 views</title></circle>
+  <circle cx="830.1538461538462" cy="362.45454545454544" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 1, 2026: 4 clones</title></circle>
+  <circle cx="864.6153846153845" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 2, 2026: 0 views</title></circle>
+  <circle cx="864.6153846153845" cy="348.59090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 2, 2026: 14 clones</title></circle>
+  <circle cx="899.0769230769231" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 3, 2026: 0 views</title></circle>
+  <circle cx="899.0769230769231" cy="363.84090909090907" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 3, 2026: 3 clones</title></circle>
+  <circle cx="933.5384615384615" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 4, 2026: 0 views</title></circle>
+  <circle cx="933.5384615384615" cy="361.0681818181818" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 4, 2026: 5 clones</title></circle>
+  <circle cx="968" cy="368" r="4" fill="#38bdf8" stroke="#020617" stroke-width="2"><title>Dec 5, 2026: 0 views</title></circle>
+  <circle cx="968" cy="338.8863636363636" r="4" fill="#a855f7" stroke="#020617" stroke-width="2"><title>Dec 5, 2026: 21 clones</title></circle>
 </svg>
